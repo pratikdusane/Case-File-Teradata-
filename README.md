@@ -1,5 +1,7 @@
 # Case File
 
+**Live prototype:** https://pratikdusane.github.io/Case-File-Teradata-/
+
 A design prototype of an AI partner that helps a data scientist find out why a live fraud model got worse, and decide what to do about it.
 
 Precision fell from 91% to 83% over a weekend. Apart from the facts in the challenge brief, every number, time and name here is made up. Nothing is connected to a real bank or model, and the agent's replies are scripted.
